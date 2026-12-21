@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OmniVita Pulse — Politique de confidentialité / Privacy Policy</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="index.html">
+        <span class="logo" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 12h4l3-7 4 14 3-7h4"/>
+          </svg>
+        </span>
+        OmniVita Pulse
+      </a>
+      <div class="nav-right">
+        <a class="nav-link" href="index.html">
+          <span data-lang="fr">Accueil</span>
+          <span data-lang="en">Home</span>
+        </a>
+        <button class="lang-btn" id="langToggle" type="button" aria-label="Switch language">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap policy-body">
+    <section>
+      <span class="badge">Mise à jour / Updated: 2026-12-21</span>
+
+      <!-- FR -->
+      <div data-lang="fr">
+        <h1>Politique de confidentialité — OmniVita Pulse</h1>
+        <p><strong>Principe fondamental :</strong> vos données sportives et de santé n’appartiennent qu’à vous. OmniVita Pulse est conçue selon une architecture <strong>100 % locale, sans serveur</strong>.</p>
+
+        <h2>1. Données collectées par OmniVita Pulse</h2>
+        <p><strong>Aucune donnée n’est collectée, vendue ou stockée par l’éditeur d’OmniVita Pulse.</strong> L’application ne dispose d’aucun serveur backend, ne demande pas de création de compte et n’intègre ni publicité, ni outil d’analyse comportementale, ni traceur.</p>
+
+        <h2>2. Stockage local sur votre appareil</h2>
+        <ul>
+          <li>Vos mesures quotidiennes (pas, sommeil, VFC/HRV, FC au repos, poids, tension artérielle, SpO2) et vos activités sportives sont enregistrées uniquement dans une base <strong>SQLite privée</strong> sur votre smartphone.</li>
+          <li>Les clés API personnelles que vous saisissez volontairement (Garmin, Gemini, OpenAI, Claude ou Mistral) sont stockées localement de façon chiffrée via <strong>Android Keystore</strong>.</li>
+        </ul>
+
+        <h2>3. Utilisation de Health Connect (Android)</h2>
+        <p>OmniVita Pulse accède à <strong>Health Connect en lecture seule</strong> uniquement pour les types de données que vous autorisez explicitement : pas, sommeil, fréquence cardiaque, fréquence cardiaque au repos, variabilité cardiaque (RMSSD), poids, tension artérielle, saturation en oxygène, séances d’exercice, distance, calories et, si vous l’autorisez, l’historique antérieur à 30 jours (<code>READ_HEALTH_DATA_HISTORY</code>).</p>
+        <p>L’utilisation des informations reçues de Health Connect est conforme aux règles de Google Play (<em>Health Connect Permissions policy</em>), y compris les exigences d’utilisation limitée. Elles ne sont jamais utilisées à des fins publicitaires, d’assurance, d’emploi ou de profilage commercial.</p>
+
+        <h2>4. Flux sortants déclenchés uniquement par vous</h2>
+        <ul>
+          <li><strong>Garmin Personal API</strong> : appel direct depuis votre téléphone vers Garmin avec votre propre clé API.</li>
+          <li><strong>Export Markdown (<code>.md</code>)</strong> : fichier généré localement et partagé uniquement avec l’application ou l’IA que vous sélectionnez.</li>
+          <li><strong>Coach IA intégré (option avancée BYOK)</strong> : uniquement après acceptation explicite du consentement, vos résumés sont envoyés directement depuis votre téléphone vers le fournisseur IA choisi avec votre propre clé API.</li>
+        </ul>
+
+        <h2>5. Suppression des données</h2>
+        <p>Vous pouvez effacer intégralement votre base locale à tout moment depuis <strong>Réglages → Données &amp; confidentialité → Effacer toutes les données locales</strong>, ou en désinstallant l’application.</p>
+
+        <h2>6. Avertissement médical</h2>
+        <p>OmniVita Pulse fournit des analyses sportives et personnelles à titre informatif uniquement. Elle ne constitue pas un dispositif médical et ne remplace pas un avis médical.</p>
+      </div>
+
+      <!-- EN -->
+      <div data-lang="en">
+        <h1>Privacy Policy — OmniVita Pulse</h1>
+        <p><strong>Core principle:</strong> your sports and health data belong only to you. OmniVita Pulse is built with a <strong>100% local, zero-server</strong> architecture.</p>
+
+        <h2>1. Data collected by OmniVita Pulse</h2>
+        <p><strong>No data is collected, sold or stored by the publisher of OmniVita Pulse.</strong> The app has no backend server, requires no user account, and contains no ads, analytics or trackers.</p>
+
+        <h2>2. Local on-device storage</h2>
+        <ul>
+          <li>Your daily metrics (steps, sleep, HRV, resting HR, weight, blood pressure, SpO2) and workouts are stored solely in a private <strong>SQLite database</strong> on your smartphone.</li>
+          <li>Any personal API keys you choose to add (Garmin, Gemini, OpenAI, Claude or Mistral) are encrypted locally via <strong>Android Keystore</strong>.</li>
+        </ul>
+
+        <h2>3. Use of Health Connect (Android)</h2>
+        <p>OmniVita Pulse accesses <strong>Health Connect in read-only mode</strong> only for the data types you explicitly grant: steps, sleep, heart rate, resting heart rate, HRV (RMSSD), weight, blood pressure, oxygen saturation, exercise sessions, distance, total calories burned and, if granted, history beyond 30 days (<code>READ_HEALTH_DATA_HISTORY</code>).</p>
+        <p>Use of information received from Health Connect adheres to the Google Play Health Connect Permissions policy, including Limited Use requirements. Data is never used for advertising, credit, employment, insurance eligibility or commercial profiling.</p>
+
+        <h2>4. Outbound requests triggered only by you</h2>
+        <ul>
+          <li><strong>Garmin Personal API</strong>: direct call from your device to Garmin using your own API key.</li>
+          <li><strong>Markdown export (<code>.md</code>)</strong>: generated locally and shared only with the app or AI service you pick.</li>
+          <li><strong>Built-in AI Coach (optional BYOK mode)</strong>: only after explicit consent, your summaries are sent directly from your phone to your chosen AI provider using your own API key.</li>
+        </ul>
+
+        <h2>5. Data deletion</h2>
+        <p>You can erase all local data at any time via <strong>Settings → Data &amp; Privacy → Erase all local data</strong>, or by uninstalling the app.</p>
+
+        <h2>6. Medical disclaimer</h2>
+        <p>OmniVita Pulse provides sports and personal wellness insights for informational purposes only. It is not a medical device and does not replace professional medical advice.</p>
+      </div>
+    </section>
+
+    <footer>
+      <span>© 2026 OmniVita Pulse</span>
+      <a href="index.html">
+        <span data-lang="fr">← Retour à l’accueil</span>
+        <span data-lang="en">← Back to home</span>
+      </a>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      const html = document.documentElement;
+      const btn = document.getElementById('langToggle');
+      function setLang(l) {
+        html.setAttribute('lang', l);
+        btn.textContent = l === 'en' ? 'FR' : 'EN';
+        try { localStorage.setItem('ovp_lang', l); } catch (e) {}
+      }
+      const saved = (function () { try { return localStorage.getItem('ovp_lang'); } catch (e) { return null; } })();
+      const initial = saved || ((navigator.language || '').toLowerCase().startsWith('en') ? 'en' : 'fr');
+      setLang(initial);
+      btn.addEventListener('click', function () {
+        setLang(html.getAttribute('lang') === 'en' ? 'fr' : 'en');
+      });
+    })();
+  </script>
+</body>
+</html>
