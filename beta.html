@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OmniVita Pulse · Bêta Android</title>
+  <style>main.wrap{max-width:760px}fieldset{min-width:0;margin:20px 0}legend{font-weight:bold;color:var(--primary)}label{display:block}textarea,select,input[type=text]{font:inherit;width:100%;margin:8px 0 16px;padding:10px;border:1px solid #94aba9;border-radius:10px;background:white;color:inherit}textarea{min-height:84px}.rate{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}.rate label{cursor:pointer;background:var(--primary-soft);border-radius:8px;padding:10px}.rate label:has(:checked){background:var(--primary);color:white}button{cursor:pointer}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}[hidden]{display:none!important}.btn{margin-bottom:8px}#out{scroll-margin-top:100px}</style>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="index.html">
+        <span class="logo" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 12h4l3-7 4 14 3-7h4"/>
+          </svg>
+        </span>
+        OmniVita Pulse
+      </a>
+      <div class="nav-right">
+        <a class="nav-link" href="privacy.html">
+          <span data-lang="fr">Confidentialité</span>
+          <span data-lang="en">Privacy</span>
+        </a>
+        <button class="lang-btn" id="langToggle" type="button" aria-label="Switch language">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+<section><span class="badge">Android · 0.5.0-beta</span>
+<h1><span data-lang="fr">Tester OmniVita Pulse</span><span data-lang="en">Test OmniVita Pulse</span></h1>
+<p><span data-lang="fr">La version 0.5.0 est réservée aux invités. Utilisez le lien privé reçu avec votre invitation. Le téléchargement public en page d’accueil correspond à la version 0.4.3.</span><span data-lang="en">Version 0.5.0 is invitation only. Use the private link in your invitation. The public homepage download is version 0.4.3.</span></p>
+<a class="btn btn-primary" href="#survey"><span data-lang="fr">Donner mon avis · 3 min</span><span data-lang="en">Give feedback · 3 min</span></a>
+<h2><span data-lang="fr">Trois essais</span><span data-lang="en">Three things to try</span></h2>
+<ol><li><span data-lang="fr">Sauvegardez vos données avant la mise à jour. Importez ou ouvrez une séance de test.</span><span data-lang="en">Back up your data before updating. Import or open a sample workout.</span></li>
+<li><span data-lang="fr">Comparez la dernière séance à une sortie similaire. Que remarquez-vous ?</span><span data-lang="en">Compare your latest workout to a similar one. What stands out?</span></li>
+<li><span data-lang="fr">Facultatif · Dans le Coach IA, retirez une catégorie de données et vérifiez l’aperçu. Vous pouvez refuser l’envoi.</span><span data-lang="en">Optional · In AI Coach, remove a data category and check the preview. You can decline to send.</span></li></ol>
+<p><span data-lang="fr">Privilégiez les données fictives. Un envoi partage le rapport avec votre IA et peut entraîner des frais. Vérifiez les chiffres. En cas de perte de données ou de partage inattendu, arrêtez et prévenez votre contact.</span><span data-lang="en">Use sample data where possible. Sending a report shares it with your AI provider and may incur costs. Check the numbers. If data disappears or is shared unexpectedly, stop and notify your contact.</span></p></section>
+<form id="survey" style="scroll-margin-top:100px" autocomplete="off">
+<h2><span data-lang="fr">Votre retour</span><span data-lang="en">Your feedback</span></h2>
+<p><span data-lang="fr">Aucun envoi automatique. Ne saisissez ni nom, ni donnée de santé, ni clé API.</span><span data-lang="en">No automatic submission. Do not enter names, health data or API keys.</span></p>
+<label><span data-lang="fr">Étape atteinte</span><span data-lang="en">Stage reached</span><select id="step" name="Étape"></select></label>
+<label><span data-lang="fr">Téléphone et version Android (facultatif)</span><span data-lang="en">Phone and Android version (optional)</span><input type="text" name="Android"></label>
+<div id="ratings"><p><span data-lang="fr">1 = pas du tout d’accord · 5 = tout à fait d’accord · N/A = non testé</span><span data-lang="en">1 = strongly disagree · 5 = strongly agree · N/A = not tested</span></p><fieldset class="card"><legend>Solution</legend><span data-lang="fr">La comparaison m’a appris quelque chose d’utile sur ma progression.</span><span data-lang="en">The comparison taught me something useful about my progress.</span><div class="rate"><label><input required type="radio" name="Solution" value="1"> 1</label><label><input required type="radio" name="Solution" value="2"> 2</label><label><input required type="radio" name="Solution" value="3"> 3</label><label><input required type="radio" name="Solution" value="4"> 4</label><label><input required type="radio" name="Solution" value="5"> 5</label><label><input required type="radio" name="Solution" value="N/A"> N/A</label></div><label><span data-lang="fr">Quel apport par rapport à votre outil habituel ? (facultatif)</span><span data-lang="en">What did you learn beyond your usual tool? (optional)</span><textarea name="Solution +"></textarea></label></fieldset>
+<fieldset class="card"><legend>Convenience</legend><span data-lang="fr">J’ai retrouvé et analysé ma séance sans aide.</span><span data-lang="en">I found and analysed my workout without help.</span><div class="rate"><label><input required type="radio" name="Convenience" value="1"> 1</label><label><input required type="radio" name="Convenience" value="2"> 2</label><label><input required type="radio" name="Convenience" value="3"> 3</label><label><input required type="radio" name="Convenience" value="4"> 4</label><label><input required type="radio" name="Convenience" value="5"> 5</label><label><input required type="radio" name="Convenience" value="N/A"> N/A</label></div><label><span data-lang="fr">Où avez-vous hésité ? (facultatif)</span><span data-lang="en">Where did you hesitate? (optional)</span><textarea name="Convenience +"></textarea></label></fieldset>
+<fieldset class="card"><legend>Experience</legend><span data-lang="fr">J’ai envie de revenir après ma prochaine séance.</span><span data-lang="en">I want to return after my next workout.</span><div class="rate"><label><input required type="radio" name="Experience" value="1"> 1</label><label><input required type="radio" name="Experience" value="2"> 2</label><label><input required type="radio" name="Experience" value="3"> 3</label><label><input required type="radio" name="Experience" value="4"> 4</label><label><input required type="radio" name="Experience" value="5"> 5</label><label><input required type="radio" name="Experience" value="N/A"> N/A</label></div><label><span data-lang="fr">Quel écran a influencé votre réponse ? (facultatif)</span><span data-lang="en">Which screen influenced your answer? (optional)</span><textarea name="Experience +"></textarea></label></fieldset>
+<fieldset class="card"><legend>Trust</legend><span data-lang="fr">Je savais quelles données le Coach allait recevoir avant de décider.</span><span data-lang="en">I knew what the Coach would receive before deciding.</span><div class="rate"><label><input required type="radio" name="Trust" value="1"> 1</label><label><input required type="radio" name="Trust" value="2"> 2</label><label><input required type="radio" name="Trust" value="3"> 3</label><label><input required type="radio" name="Trust" value="4"> 4</label><label><input required type="radio" name="Trust" value="5"> 5</label><label><input required type="radio" name="Trust" value="N/A"> N/A</label></div><label><span data-lang="fr">Un chiffre douteux ou une donnée inattendue ? Indiquez uniquement le type. (facultatif)</span><span data-lang="en">Unexpected data or suspicious figures? Mention only the type. (optional)</span><textarea name="Trust +"></textarea></label></fieldset>
+</div><label><span data-lang="fr">Votre priorité ou le problème rencontré (étapes, résultat attendu et résultat observé)</span><span data-lang="en">Your top priority or issue (steps, expected and actual result)</span><textarea name="Feedback" id="issue"></textarea></label>
+<button class="btn btn-primary"><span data-lang="fr">Relire mon retour</span><span data-lang="en">Review feedback</span></button></form>
+<section hidden id="out" class="card"><pre id="result"></pre><p><span data-lang="fr">Transmettez votre retour en privé à la personne qui vous a invité.</span><span data-lang="en">Send your feedback privately to the person who invited you.</span></p>
+<button class="btn btn-primary" id="share"><span data-lang="fr">Partager</span><span data-lang="en">Share</span></button> <button class="btn btn-secondary" id="copy"><span data-lang="fr">Copier</span><span data-lang="en">Copy</span></button> <a id="txt" download="pulse-beta.txt"><span data-lang="fr">Fichier texte</span><span data-lang="en">Text file</span></a><div role="status" id="status"></div></section>
+<script>
+const el=id=>document.getElementById(id)
+const step=el('step')
+function translateSteps(){
+ const idx=step.selectedIndex
+ const labels=document.documentElement.lang==='en'?['Tested the app','Download failed','Installation failed','Startup failed']:['Application essayée','Téléchargement impossible','Installation impossible','Blocage au lancement']
+ step.replaceChildren(...labels.map(x=>new Option(x,x)))
+ step.selectedIndex=Math.max(0,idx)
+}
+new MutationObserver(translateSteps).observe(document.documentElement,{attributes:true,attributeFilter:['lang']})
+translateSteps()
+step.onchange=()=>{
+ const stop=step.selectedIndex>0
+ el('ratings').hidden=stop
+ document.querySelectorAll('fieldset').forEach(f=>f.disabled=stop)
+ el('issue').required=stop
+}
+el('survey').oninput=()=>el('out').hidden=true
+el('survey').onsubmit=e=>{
+ e.preventDefault()
+ const text='OmniVita Pulse · 0.5.0-beta\n'+[...new FormData(e.target)].filter(a=>a[1].trim()).map(a=>a.join(' — ')).join('\n')
+ el('result').textContent=text
+ el('out').hidden=false
+ el('status').textContent=''
+ el('txt').href='data:text/plain;charset=utf-8,'+encodeURIComponent(text)
+ el('share').hidden=!navigator.share
+ el('share').onclick=()=>navigator.share({text}).catch(()=>{})
+ el('copy').onclick=async()=>{
+ try{await navigator.clipboard.writeText(text);el('status').textContent=document.documentElement.lang==='fr'?'Copié':'Copied'}
+ catch{el('result').focus();el('status').textContent=document.documentElement.lang==='fr'?'Utilisez le fichier texte.':'Use the text file.'}}
+ el('out').scrollIntoView()
+}
+</script>
+<footer>
+      <span>© 2026 OmniVita Pulse</span>
+      <span>
+        <a href="privacy.html">
+          <span data-lang="fr">Politique de confidentialité</span>
+          <span data-lang="en">Privacy Policy</span>
+        </a>
+      </span>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      const html = document.documentElement;
+      const btn = document.getElementById('langToggle');
+      function setLang(l) {
+        html.setAttribute('lang', l);
+        btn.textContent = l === 'en' ? 'FR' : 'EN';
+        try { localStorage.setItem('ovp_lang', l); } catch (e) {}
+      }
+      const saved = (function () { try { return localStorage.getItem('ovp_lang'); } catch (e) { return null; } })();
+      const initial = saved || ((navigator.language || '').toLowerCase().startsWith('en') ? 'en' : 'fr');
+      setLang(initial);
+      btn.addEventListener('click', function () {
+        setLang(html.getAttribute('lang') === 'en' ? 'fr' : 'en');
+      });
+    })();
+  </script>
+</body>
+</html>
